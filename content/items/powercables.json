@@ -1,7 +1,7 @@
 {
   "id": "powercables",
-  "mfr": "Eurorack",
-  "name": "Power cables 16-pin to 10-pin, 6 pcs",
+  "mfr": "Generic",
+  "name": "Eurorack power cables 16-pin to 10-pin, 6 pcs",
   "price": 10,
   "hp": 0,
   "fmt": "acc",
