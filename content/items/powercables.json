@@ -47,5 +47,7 @@
     "en": "Six Eurorack power ribbon cables, sold as one lot. 16-pin at one end, 10-pin at the other: the usual cable between a 16-pin bus board header and a module with a 10-pin power header. About 20 cm each — cut at 25 cm, and fitting the connectors takes up a little of the length.",
     "fi": "Kuusi eurorack-virtakaapelia, myydään yhtenä eränä. 16-nastainen liitin toisessa päässä, 10-nastainen toisessa: tavallinen kaapeli 16-nastaisen virtakiskon ja 10-nastaisella virtaliittimellä varustetun moduulin väliin. Pituus noin 20 cm — leikattu 25 cm:n mittaan, mutta terminointi syö vähän pituutta.",
     "sv": "Sex eurorack-strömkablar, säljs som ett parti. 16-polig kontakt i ena änden, 10-polig i den andra: den vanliga kabeln mellan ett 16-poligt busskort och en modul med 10-polig strömkontakt. Cirka 20 cm vardera — kapade till 25 cm, men kontakteringen tar lite av längden."
-  }
+  },
+  "img": "https://raw.githubusercontent.com/spongefile/eurorackfi/main/content/images/powercables.jpg",
+  "imgIsIllustration": true
 }
