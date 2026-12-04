@@ -70,5 +70,6 @@
     "sv": "Tio analoga trumröster och en 64-stegs sekvensiator i en bordslåda — bastrumma, två virvlar, tomtrummor, koskälla, cymbal, hi-hats och en FM-trumma, var och en med en Color-knapp som växlar till en andra karaktär. Över mixutgången ligger en analog distorsion med egen ratt, och det är den som ger maskinen tänder. Sekvensiatorn klarar polyrytm ordentligt: enskilda spår kan ha olika längd mot varandra, så ett mönster driver i stället för att loopa platt. 64 mönster, kedjebara till 16 låtar, MIDI in och ut, klocka in och ut, USB. Separata utgångar för bastrumma, virvlar, hi-hats och FM-trumma. 1984 är den begränsade gräddvita och orange utgåvan — samma maskin som standardmodellen inuti, i en annan kostym."
   },
   "negotiating": false,
-  "who": "mikko"
+  "who": "mikko",
+  "hidden": true
 }
