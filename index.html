@@ -2361,11 +2361,14 @@ function detailHTML(m){
        shot, so it must not blink out when you page through the photos */
     tinkHTML(m,84)+
     '</div>'+
-    /* every other credit variant attributes someone else's image (ModularGrid,
-       the manufacturer, a component shot) — a shop product photo is the
-       seller's own, so crediting it at all is odd and crediting it to the
-       manufacturer, which the fallback would do, is flatly wrong */
-    (((S.shot===1&&m.img)||(S.shot===2&&m.img2)||(S.shot===3&&m.img3))&&m.fmt!=="acc"?'<p class="pcredit">'+
+    /* acc suppresses only the FALLBACK credit: a shop product photo is the
+       seller's own, so the default manufacturer attribution would be flatly
+       wrong there. An explicit flag is a deliberate statement about this
+       image and must render even on acc — an uncredited illustration
+       (powercables) reads as a photo of the actual goods, which is worse
+       than the odd credit the suppression was avoiding. */
+    (((S.shot===1&&m.img)||(S.shot===2&&m.img2)||(S.shot===3&&m.img3))
+      &&(m.fmt!=="acc"||m.imgIsIllustration||m.imgIsComponent||m.imgIsDealer||m.imgIsOwn||(m.imgIsModularGrid&&m.mgSlug))?'<p class="pcredit">'+
       (m.imgIsModularGrid&&m.mgSlug
         ? esc(T2.pcreditMG)+' <a href="https://modulargrid.net/e/'+m.mgSlug+'" target="_blank" rel="noopener">ModularGrid</a>'
         : esc(m.imgIsIllustration?T2.pcreditIllus:(m.imgIsComponent?T2.pcreditComp:(m.imgIsOwn?T2.pcreditOwn:(m.imgIsDealer?T2.pcreditDealer:T2.pcredit)))))
