@@ -51,7 +51,8 @@
         "sc": 0
       },
       "img": "https://raw.githubusercontent.com/spongefile/eurorackfi/main/content/images/wish/wslash.jpg",
-      "url": "https://www.whimsicalraps.com/products/wslash"
+      "url": "https://www.whimsicalraps.com/products/wslash",
+      "hidden": true
     },
     {
       "type": "product",

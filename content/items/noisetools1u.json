@@ -24,7 +24,7 @@
   ],
   "mfr": "Intellijel",
   "id": "noisetools1u",
-  "negotiating": false,
+  "negotiating": true,
   "oneU": true,
   "who": "spongefile",
   "extra": {

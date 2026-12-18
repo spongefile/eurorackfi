@@ -90,5 +90,6 @@
   "cats": [
     "Filter"
   ],
-  "who": "spongefile"
+  "who": "spongefile",
+  "hidden": true
 }
